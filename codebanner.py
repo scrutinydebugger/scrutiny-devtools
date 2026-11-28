@@ -64,6 +64,7 @@ class Language(enum.Enum):
     TYPESCRIPT = enum.auto()
     BASH = enum.auto()
     CMAKE = enum.auto()
+    RUST = enum.auto()
 
 
 class CodeBanner:
@@ -151,6 +152,9 @@ class CodeBanner:
 
         if extension in ['.cmake']:
             return Language.CMAKE
+
+        if extension in ['.rs']:
+            return Language.RUST
 
         if os.path.basename(filename) == 'CMakeLists.txt':
             return Language.CMAKE
@@ -263,6 +267,11 @@ class CodeBanner:
             skip_patterns = []
             comment_pattern = [r'^\s*#(.*)', r'^\s+$']
             shebang = ''
+        elif language == Language.RUST:
+            skip_patterns = []
+            # Matches both "//" and "//!" so that a plain-comment banner gets converted.
+            comment_pattern = [r'^\s*//(.*)', r'^\s+$']
+            shebang = ''
         else:
             raise NotImplementedError('Unsupported language %s' % language)
 
@@ -332,6 +341,9 @@ class CodeBanner:
             comment_char = "//"
         elif language in [Language.PYTHON, Language.BASH, Language.CMAKE]:
             comment_char = "#"
+        elif language == Language.RUST:
+            # Inner doc comment: documents the enclosing crate/module, shown on hover by rust-analyzer.
+            comment_char = "//!"
         else:
             raise Exception('Unknown language %s' % language)
 
