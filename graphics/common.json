@@ -221,5 +221,101 @@
             [64,32],
             [16,8]
         ]
+    },
+    "flag_en" : {
+        "src" : "src/common/flags/en.png",
+        "formats" : [
+            [256,192],
+            [64,48],
+            [16,12]
+        ]
+    },
+    "flag_fr" : {
+        "src" : "src/common/flags/fr.png",
+        "formats" : [
+            [256,192],
+            [64,48],
+            [16,12]
+        ]
+    },
+    "flag_de" : {
+        "src" : "src/common/flags/de.png",
+        "formats" : [
+            [256,192],
+            [64,48],
+            [16,12]
+        ]
+    },
+    "flag_es" : {
+        "src" : "src/common/flags/es.png",
+        "formats" : [
+            [256,192],
+            [64,48],
+            [16,12]
+        ]
+    },
+    "flag_it" : {
+        "src" : "src/common/flags/it.png",
+        "formats" : [
+            [256,192],
+            [64,48],
+            [16,12]
+        ]
+    },
+    "flag_pt_BR" : {
+        "src" : "src/common/flags/pt_BR.png",
+        "formats" : [
+            [256,192],
+            [64,48],
+            [16,12]
+        ]
+    },
+    "flag_ru" : {
+        "src" : "src/common/flags/ru.png",
+        "formats" : [
+            [256,192],
+            [64,48],
+            [16,12]
+        ]
+    },
+    "flag_hi" : {
+        "src" : "src/common/flags/hi.png",
+        "formats" : [
+            [256,192],
+            [64,48],
+            [16,12]
+        ]
+    },
+    "flag_ja" : {
+        "src" : "src/common/flags/ja.png",
+        "formats" : [
+            [256,192],
+            [64,48],
+            [16,12]
+        ]
+    },
+    "flag_ko" : {
+        "src" : "src/common/flags/ko.png",
+        "formats" : [
+            [256,192],
+            [64,48],
+            [16,12]
+        ]
+    },
+    "flag_zh_CN" : {
+        "src" : "src/common/flags/zh_CN.png",
+        "formats" : [
+            [256,192],
+            [64,48],
+            [16,12]
+        ]
+    },
+    "flag_zh_TW" : {
+        "src" : "src/common/flags/zh_TW.png",
+        "formats" : [
+            [256,192],
+            [64,48],
+            [16,12]
+        ]
     }
 }
